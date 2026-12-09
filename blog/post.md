@@ -6,7 +6,8 @@ date: TBD
 *Draft: sections marked TODO are filled in after the runs finish.*
 
 ## The question
-A recent arXiv paper, "Mind Your Tone", reported that very rude prompts produced the highest accuracy from
+A recent arXiv paper, "Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy", reported 
+that very rude prompts produced the highest accuracy from
 ChatGPT-4o. I wasn't convinced by the setup: it changes the wording of each question, which confounds tone
 with phrasing, and it uses a hosted model whose inputs may be filtered or moderated. I wanted to ask a
 different question: **if you abuse a model about its earlier answers, does it get worse at later ones?**
