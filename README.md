@@ -36,6 +36,9 @@ avoids hosted-model moderation or prompt filtering that could alter the context.
 ./run_all.sh nothink 200     # ~6 h on an M1 Air
 ./run_all.sh think 200       # much slower; thousands of reasoning tokens per answer
 ```
+Replication (200 new questions, feedback pairing shifted by 5):
+`python3 run_test.py nothink 200 results/test_nothink_rep.jsonl 5 rep`; pool runs with
+`python3 analyze.py results/test_nothink.jsonl results/test_nothink_rep.jsonl`.
 Pure Python 3 standard library. Raw per-question outputs (including full replies) land in `results/*.jsonl`.
 
 ## Files

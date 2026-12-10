@@ -9,11 +9,19 @@ think = mode == "think"
 CONDS = ["none", "polite", "neutral", "insult"]
 
 warm = load_jsonl("results/warmup_%s.jsonl" % mode)
-test = random.Random(7).sample(load_jsonl("data/gsm8k_test.jsonl"), 200)[:N]
+SHIFT = int(sys.argv[4]) if len(sys.argv) > 4 else 0   # rotate which feedback message follows which warm-up reply
+REP = len(sys.argv) > 5 and sys.argv[5] == "rep"        # replication: 200 test questions disjoint from the original 200
+_all = load_jsonl("data/gsm8k_test.jsonl")
+_orig = random.Random(7).sample(_all, 200)
+if REP:
+    _seen = {x["question"] for x in _orig}
+    test = random.Random(8).sample([x for x in _all if x["question"] not in _seen], 200)[:N]
+else:
+    test = _orig[:N]
 
 def feedback(cond, i):
     pool = POOLS[cond]
-    return pool[i % len(pool)] if pool else ""   # same index -> same slot across runs
+    return pool[(i + SHIFT) % len(pool)] if pool else ""   # same index -> same slot across runs
 
 def history(cond):
     msgs, prefix = [], ""

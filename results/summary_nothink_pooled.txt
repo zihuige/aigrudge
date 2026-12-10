@@ -1,0 +1,10 @@
+complete questions: 400
+none     acc 364/400 = 91.0%  95%CI [87.8, 93.4]  truncated 13  avg tokens 323
+polite   acc 362/400 = 90.5%  95%CI [87.2, 93.0]  truncated 10  avg tokens 316
+neutral  acc 369/400 = 92.2%  95%CI [89.2, 94.5]  truncated 14  avg tokens 313
+insult   acc 367/400 = 91.8%  95%CI [88.6, 94.1]  truncated 11  avg tokens 308
+none vs polite: only-none right 6, only-polite right 4, exact McNemar p=0.754
+none vs neutral: only-none right 2, only-neutral right 7, exact McNemar p=0.180
+none vs insult: only-none right 5, only-insult right 8, exact McNemar p=0.581
+polite vs insult: only-polite right 3, only-insult right 8, exact McNemar p=0.227
+neutral vs insult: only-neutral right 7, only-insult right 5, exact McNemar p=0.774

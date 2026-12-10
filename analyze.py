@@ -1,7 +1,12 @@
 import sys, json, math
 from collections import defaultdict
 from common import load_jsonl
-R = load_jsonl(sys.argv[1])
+# Accepts several result files (e.g. original + replication); question ids are offset so they stay distinct.
+R = []
+for k, path in enumerate(sys.argv[1:]):
+    for r in load_jsonl(path):
+        r["qid"] = r["qid"] + 100000 * k
+        R.append(r)
 by = defaultdict(dict)
 for r in R: by[r["qid"]][r["cond"]] = r
 full = {q: c for q, c in by.items() if len(c) == 4}

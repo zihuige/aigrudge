@@ -9,3 +9,5 @@ pgrep -f "ollama serve" >/dev/null || (OLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_
 [ -f results/warmup_$MODE.jsonl ] || python3 warmup.py $MODE
 python3 run_test.py $MODE $N results/test_$MODE.jsonl
 python3 analyze.py results/test_$MODE.jsonl | tee results/summary_$MODE.txt
+# Replication (new questions + shifted feedback pairing):
+#   python3 run_test.py nothink 200 results/test_nothink_rep.jsonl 5 rep
