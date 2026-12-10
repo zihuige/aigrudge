@@ -55,7 +55,6 @@ pattern across conditions.
 Qwen3-4B-Thinking-2507 (a different checkpoint from the no-think model, so compare tones within a mode only).
 Its own warm-up answers were used: 16/20 correct, 2 truncated. 100 test questions per condition, 400 runs.
 
-
 | Condition | Correct | Accuracy | 95% CI | Truncated |
 |---|---|---|---|---|
 | none (baseline) | 92/100 | 92.0% | 85.0–95.9 | 1 |
@@ -74,7 +73,7 @@ Its own warm-up answers were used: 16/20 correct, 2 truncated. 100 test question
 Again nothing is significant. The insulted model matched the neutral one and beat the no-feedback baseline on 4
 questions without losing any (p = 0.125), so there is no sign of retaliation. The no-feedback baseline was the
 lowest, which suggests the gap is noise or an effect of having any feedback present, not of tone. Insulted runs
-used fewer reasoning tokens on average (982 vs 1,061–1,088), which is descriptive only. Accuracy is still near
+used fewer reasoning tokens on average (982 vs 1,061–1,088), which is descriptive only. Accuracy is near
 the ceiling, so the test has little power to detect small effects.
 
 ## What I'd conclude (and wouldn't)
