@@ -54,7 +54,7 @@ pattern across conditions.
 ## Results: think mode
 Qwen3-4B-Thinking-2507 (a different checkpoint from the no-think model, so compare tones within a mode only).
 Its own warm-up answers were used: 16/20 correct, 2 truncated. 100 test questions per condition, 400 runs.
-The first 50 questions were all at ceiling (98–100% in every condition); extending to 100 gave:
+
 
 | Condition | Correct | Accuracy | 95% CI | Truncated |
 |---|---|---|---|---|
