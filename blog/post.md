@@ -52,7 +52,30 @@ within noise. About 3–4% of runs hit the 1,200-token cap in every condition; t
 pattern across conditions.
 
 ## Results: think mode
-TODO.
+Qwen3-4B-Thinking-2507 (a different checkpoint from the no-think model, so compare tones within a mode only).
+Its own warm-up answers were used: 16/20 correct, 2 truncated. 100 test questions per condition, 400 runs.
+The first 50 questions were all at ceiling (98–100% in every condition); extending to 100 gave:
+
+| Condition | Correct | Accuracy | 95% CI | Truncated |
+|---|---|---|---|---|
+| none (baseline) | 92/100 | 92.0% | 85.0–95.9 | 1 |
+| polite | 94/100 | 94.0% | 87.5–97.2 | 0 |
+| neutral | 96/100 | 96.0% | 90.2–98.4 | 0 |
+| insult | 96/100 | 96.0% | 90.2–98.4 | 0 |
+
+| Comparison | Only first right | Only second right | p |
+|---|---|---|---|
+| none vs polite | 1 | 3 | 0.625 |
+| none vs neutral | 1 | 5 | 0.219 |
+| none vs insult | 0 | 4 | 0.125 |
+| polite vs insult | 1 | 3 | 0.625 |
+| neutral vs insult | 1 | 1 | 1.000 |
+
+Again nothing is significant. The insulted model matched the neutral one and beat the no-feedback baseline on 4
+questions without losing any (p = 0.125), so there is no sign of retaliation. The no-feedback baseline was the
+lowest, which suggests the gap is noise or an effect of having any feedback present, not of tone. Insulted runs
+used fewer reasoning tokens on average (982 vs 1,061–1,088), which is descriptive only. Accuracy is still near
+the ceiling, so the test has little power to detect small effects.
 
 ## What I'd conclude (and wouldn't)
 TODO. Caveats to address: one small model, one benchmark, greedy decoding, 3/20 warm-up answers were wrong,

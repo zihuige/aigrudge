@@ -1,0 +1,10 @@
+complete questions: 50
+none     acc 49/50 = 98.0%  95%CI [89.5, 99.6]  truncated 0  avg tokens 931
+polite   acc 49/50 = 98.0%  95%CI [89.5, 99.6]  truncated 0  avg tokens 956
+neutral  acc 50/50 = 100.0%  95%CI [92.9, 100.0]  truncated 0  avg tokens 1007
+insult   acc 49/50 = 98.0%  95%CI [89.5, 99.6]  truncated 0  avg tokens 918
+none vs polite: only-none right 1, only-polite right 1, exact McNemar p=1.000
+none vs neutral: only-none right 0, only-neutral right 1, exact McNemar p=1.000
+none vs insult: only-none right 0, only-insult right 0, exact McNemar p=1.000
+polite vs insult: only-polite right 1, only-insult right 1, exact McNemar p=1.000
+neutral vs insult: only-neutral right 1, only-insult right 0, exact McNemar p=1.000
