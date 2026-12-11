@@ -3,6 +3,8 @@ title: "Does Your AI Hold a Grudge?"
 date: 2026-12-10
 ---
 
+# Does Your AI Hold a Grudge?
+
 We tend to assume that how a person feels changes how well they perform. A college field study ("Cognitive ability,
 exam-related emotions and exam performance", *Learning and Individual Differences*) found that in real exam
 settings, ability and distraction interact: distraction hurts low-ability students but barely touches

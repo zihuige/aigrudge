@@ -1,5 +1,7 @@
 # Does an LLM retaliate when you insult it?
 
+**Write-up:** [Does Your AI Hold a Grudge?](blog/post.md)
+
 A small, fully local experiment: does abusive (or kind) feedback earlier in a conversation change a
 model's accuracy on later, unrelated math questions?
 
