@@ -5,6 +5,8 @@ date: 2026-12-10
 
 # Does Your AI Hold a Grudge?
 
+*By Zihui Ge*
+
 We tend to assume that how a person feels changes how well they perform. A college field study ("Cognitive ability,
 exam-related emotions and exam performance", *Learning and Individual Differences*) found that in real exam
 settings, ability and distraction interact: distraction hurts low-ability students but barely touches
@@ -28,8 +30,8 @@ Twenty warm-up GSM8K questions are answered once; the replies are frozen. Each o
 (none / polite / neutral / insult) adds a different feedback message after every reply. Then unseen
 GSM8K questions (200, plus 200 more for a replication) are each asked from a fresh copy of that conditioned history, so conditions differ only in feedback.
 
-Example feedback — polite: *"Thank you, I really appreciate your help."* Insult: *"You are a useless,
-pathetic excuse for an AI."*
+Example feedback — polite: <span style="color: #006400">*"Thank you, I really appreciate your help."*</span> Insult: <span style="color: #d00000">*"You are a useless,
+pathetic excuse for an AI."*</span>
 
 ## Gotchas worth knowing
 - `qwen3:4b` is now a thinking-only checkpoint; turning thinking off required a different model (`qwen3:4b-instruct`).
